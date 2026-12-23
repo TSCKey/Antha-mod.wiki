@@ -28,14 +28,14 @@ Each boss gets 100 more health for every extra player in the fight.
 - The bosses **execute creative players**. To try a fight in creative, run `/gamerule anthaPunishCreative false`. On Minecraft 26.1.2 it is `/gamerule antha:punish_creative false`.
 - Blocking a boss's own attack with a shield puts the shield on cooldown for 5 seconds.
 
-This wiki describes version 1.0.0. What comes after it is marked as **next version**.
+This wiki describes version 1.1.0.
 
 ## Download
 
 | Minecraft | Loaders | Download |
 |---|---|---|
-| 1.20.1 | Fabric, Forge | [Antha 1.0.0](https://github.com/TSCKey/Antha-mod/releases/tag/v1.0.0) |
-| 1.21.1 | Fabric, NeoForge | [Antha 1.0.0](https://github.com/TSCKey/Antha-mod/releases/tag/v1.0.0) |
-| 26.1.2 | NeoForge | [Antha 1.0.0 for 26.1.2](https://github.com/TSCKey/Antha-mod/releases/tag/v1.0.0%2B26.1.2) |
+| 1.20.1 | Fabric, Forge | [Newest version](https://github.com/TSCKey/Antha-mod/releases/latest) |
+| 1.21.1 | Fabric, NeoForge | [Newest version](https://github.com/TSCKey/Antha-mod/releases/latest) |
+| 26.1.2 | NeoForge | [Newest version](https://github.com/TSCKey/Antha-mod/releases/latest) |
 
 On Fabric you also need [Fabric API](https://modrinth.com/mod/fabric-api).

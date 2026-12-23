@@ -51,12 +51,8 @@ It was only a nightmare. You wake up in your bed with 3 hearts and Weakness, and
 
 ## If you win
 
-Iram breaks apart and spirals into your staff, and you wake up in bed with the [Nasnas Staff](The-Staff).
+He leaves the **Heart of Iram**. After 2 seconds it goes to everyone who is still in Iram, and it can't be lost, even with a full inventory. Iram stays until one of you right-clicks the heart, so take your time.
 
-If nobody has an Al-Mi'raj Staff anymore, he leaves the **Heart of Iram**. Right-click it to wake up. It can't come home with you.
+Then the city breaks apart and spirals into your staff, and you wake up in bed with the [Nasnas Staff](The-Staff).
 
-### In the next version
-
-This change is finished, but not in a download yet:
-
-He always leaves the **Heart of Iram**. After 2 seconds it goes to everyone who is still in Iram, and it can't be lost, even with a full inventory. Iram stays until one of you right-clicks the heart, so take your time. Then the city goes into the staff, and you wake up.
+One win upgrades one staff: that of the player who dealt the last hit, or else of the nearest one who has an Al-Mi'raj Staff. If nobody has one anymore, Iram goes into its own heart, and you wake up without an upgrade.

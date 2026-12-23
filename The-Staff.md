@@ -47,6 +47,11 @@ The staff has two modes. **Sneak and right-click** to switch between them.
 
 - **Throw:** hold right-click for half a second and let go. The staff flies like a trident and comes back to you.
 - **Launch:** hold and let go to shoot yourself the way you are looking. It works anywhere, not only in water or rain, and hurts whoever you hit.
+- **Dive** (Al-Mi'raj and Nasnas only): **sneak** in mid-air after a launch to plunge where you are looking. If you look up or straight ahead, you still go down at a slant.
+
+### Your own keys
+
+Under *Antha Staffs* in the Controls menu, you can choose a key for diving and one for switching the mode. Both start empty. A key you choose replaces sneaking for that action.
 
 Repair it at an anvil with an Antha Head. Fire and lava can't destroy a dropped staff.
 
@@ -69,16 +74,7 @@ Repair it at an anvil with an Antha Head. Fire and lava can't destroy a dropped 
 | Antha | None |
 | Slayed | Burns whoever it hits for 4 seconds. Thrown, it explodes and leaves a trail of fire |
 | Kalkabot | Gives Poison II for 5 seconds. Thrown, it splashes toxin and leaves a trail of it |
-| Al-Mi'raj | Sneak in mid-air after a launch to dive. The landing deals the throw damage to everyone around you, and you take no fall damage |
-| Nasnas | When a throw hurts someone, a shadow of the staff strikes them from behind for half the damage |
+| Al-Mi'raj | Dives after a launch. The landing deals the throw damage to everyone around you, and you take no fall damage |
+| Nasnas | Dives like the Al-Mi'raj Staff. When a throw hurts someone, a shadow of the staff strikes them from behind for half the damage |
 
 The staff never hurts you and never breaks blocks.
-
-## In the next version
-
-These changes are finished, but not in a download yet:
-
-- **The Nasnas Staff dives too**, like the Al-Mi'raj Staff.
-- **You dive where you look.** If you look up or straight ahead, you still go down at a slant.
-- **Your own keys:** under *Antha Staffs* in the Controls menu, you can choose a key for diving and one for switching the mode. Both start empty, and sneaking works as before. A key you choose replaces sneaking for that action.
-- **The shadow is easier to see**, because a thrown Nasnas Staff no longer leaves an explosion cloud.
